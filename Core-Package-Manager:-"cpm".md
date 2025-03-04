@@ -26,7 +26,8 @@ At the moment, Core2 only downloads repos from the TriTechX profile. You can cha
 "python":"true",
 "requirements":"src/requirements.txt",
 "linuxrequirements":["neofetch", "lolcat", "examplepackage3"]
-"main":"coreaddonrun.sh"}```
+"main":"coreaddonrun.sh"}
+```
 
 ###BASIC RUNTIME FILE STRUCTURE
 
